@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# междинни файлове на конвейера за документите / document pipeline intermediates
+docx/clean.html
+docx/raw.docx
+docx/out.docx
+docx/final.docx
+docx/ref.docx
+docx/fig*.png
+docx/fig*.svg
+docx/en/
+docx/*.pdf
